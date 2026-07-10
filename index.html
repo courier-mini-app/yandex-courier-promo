@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru" prefix="og:http://ogp.me/ns#">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Стань курьером Яндекс Еды — доход от 3 500 ₽ в день</title>
+    <meta name="description" content="Стань курьером Яндекс Еды: гибкий график, доход от 3500 ₽ в день, выплаты каждый день. Рассчитай доход по своему городу и оставь заявку."/>
+    <meta name="keywords" content="курьер яндекс еды, работа курьером, подработка курьером, доход курьера, стать курьером"/>
+    <meta name="robots" content="index,follow"/>
+    <meta property="og:title" content="Стань курьером Яндекс Еды — доход от 3 500 ₽ в день"/>
+    <meta property="og:type" content="website"/>
+    <!-- ИСПРАВЛЕНО: всё в одну строку, без переносов -->
+    <meta property="og:url" content="https://courier-mini-app.github.io/yandex-courier-promo/" />
+    <meta property="og:image" content="https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6956cfefc3623b459e281173_6956d28010ea6a3d0c57fe9e/scale_1200"/>
+    <meta property="og:description" content="Гибкий график, доход от 3500 ₽ в день, заказы рядом с домом. Рассчитай свой доход и оставь заявку прямо сейчас."/>
+    <meta property="og:site_name" content="Работа курьером Яндекс Еды"/>
+    <!-- ИСПРАВЛЕНО: canonical тоже в одну строку -->
+    <link rel="canonical" href="https://courier-mini-app.github.io/yandex-courier-promo/" />
+
+    <style>
+      :root {
+        --primary: #fc0;
+        --primary-dark: #dba800;
+        --bg: #f5f5f7;
+        --white: #ffffff;
+        --text: #1a1a1a;
+        --border: #e0e0e0;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .container {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+      .section { padding: 48px 0; }
+      .section-title {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 24px;
+        color: var(--text);
+      }
+      .btn {
+        display: block;
+        width: 100%;
+        padding: 18px;
+        background-color: var(--primary);
+        color: #000;
+        font-weight: 700;
+        text-align: center;
+        text-decoration: none;
+        border-radius: 12px;
+        transition: background 0.2s;
+      }
+      .btn:hover { background-color: var(--primary-dark); }
+      .btn-small {
+        display: inline-block;
+        padding: 10px 16px;
+        background: var(--white);
+        border: 1px solid var(--border);
+        color: var(--text);
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 14px;
+        margin-top: 12px;
+      }
+      .btn-small:hover { border-color: var(--primary); }
+      .hero {
+        padding: 80px 0 60px;
+        text-align: center;
+        background: var(--white);
+        border-radius: 24px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+      }
+      .hero h1 {
+        font-size: 28px;
+        line-height: 1.2;
+        margin-bottom: 12px;
+        color: var(--text);
+      }
+      .hero p {
+        font-size: 16px;
+        color: #666;
+        margin-bottom: 24px;
+      }
+      .benefits-list {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+      }
+      .benefit-item {
+        padding: 8px 16px;
+        background: #f0f0f0;
+        border-radius: 20px;
+        font-size: 14px;
+        color: var(--text);
+      }
+      .contact-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 20px;
+        background: var(--white);
+        border: 1px solid var(--border);
+        color: var(--text);
+        text-decoration: none;
+        border-radius: 8px;
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+      .contact-btn:hover { border-color: var(--primary); }
+      .contact-icon { font-size: 16px; }
+      .calculator-block {
+        background: var(--white);
+        padding: 24px;
+        border-radius: 16px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+      }
+      .calc-row { margin-bottom: 16px; }
+      .calc-label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+        color: var(--text);
+      }
+      select, input[type="number"] {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        font-size: 16px;
+        background: var(--white);
+      }
+      .result-box {
+        margin: 20px 0;
+        padding: 16px;
+        background: #f9f9f9;
+        border-radius: 8px;
+        text-align: center;
+      }
+      .result-desc {
+        display: block;
+        font-size: 14px;
+        color: #666;
+        margin-bottom: 8px;
+      }
+      .result-value {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .contacts-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      @media (min-width: 480px) {
+        .contacts-grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
+      }
+      .income-block {
+        text-align: center;
+        background: var(--white);
+        padding: 24px;
+        border-radius: 16px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+      }
+      .income-value {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text);
+        margin: 8px 0;
+      }
+      .conditions-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 20px;
+      }
+      .condition-item strong {
+        display: block;
+        font-size: 14px;
+        color: var(--text);
+        margin-bottom: 4px;
+      }
+      .condition-item span {
+        font-size: 13px;
+        color: #666;
+      }
+      .form-block {
+        background: var(--white);
+        padding: 24px;
+        border-radius: 16px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+      }
+      .form-group { margin-bottom: 16px; }
+      .form-group input, .form-group select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        font-size: 16px;
+      }
+      .footer-partner {
+        margin-top: 40px;
+        text-align: center;
+        font-size: 13px;
+        color: #666;
+      }
+      .footer-partner a {
+        color: var(--primary);
+        text-decoration: underline;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <section class="hero">
+        <h1>Стань курьером Яндекс Еды</h1>
+        <p>Гибкий график, доход от 3 500 ₽ в день,<br>заказы рядом с домом</p>
+        <div class="benefits-list">
+          <div class="benefit-item">Доход каждый день</div>
+          <div class="benefit-item">График выбираешь сам</div>
+        </div>
+        <a href="https://reg.eda.yandex.ru/?advertisement_campaign=forms_for_agents&user_invite_code=cb7de4fa438e4d46bf62f740d1c9749a&utm_content=blank" class="btn">Оставить заявку</a>
+        <a href="#calculator" class="btn-small">Рассчитать доход по городу</a>
+        <div style="margin-top:20px;">
+          <a href="https://wa.me/message/F2S45S5G6RBAP1" class="contact-btn"><span class="contact-icon">💬</span>WhatsApp</a>
+          <a href="https://t.me/Partner_Off" class="contact-btn"><span class="contact-icon">📨</span>Telegram</a>
+        </div>
+      </section>
+
+      <section id="calculator" class="section">
+        <h2 class="section-title">Рассчитай свой доход</h2>
+        <div class="calculator-block">
+          <div class="calc-row">
+            <label class="calc-label">Выбери город</label>
+            <select id="calc-city">
+              <option value="msk" data-min="3500" data-max="6000">Москва</option>
+              <option value="spb" data-min="3200" data-max="5500">Санкт-Петербург</option>
+              <option value="kzn" data-min="2800" data-max="4800">Казань</option>
+              <option value="ekb" data-min="2700" data-max="4700">Екатеринбург</option>
+              <option value="nsk" data-min="2600" data-max="4500">Новосибирск</option>
+              <option value="other" data-min="2500" data-max="4200">Другой город</option>
+            </select>
+          </div>
+          <div class="calc-row">
+            <label class="calc-label">Сколько часов планируешь работать в день?</label>
+            <input type="number" id="calc-hours" min="1" max="12" value="4" placeholder="Например: 4" />
+          </div>
+          <div class="result-box">
+            <span class="result-desc">Примерный доход за смену:</span>
+            <span class="result-value" id="calc-result">—</span>
+          </div>
+          <a href="https://reg.eda.yandex.ru/?advertisement_campaign=forms_for_agents&user_invite_code=cb7de4fa438e4d46bf62f740d1c9749a&utm_content=blank" class="btn" style="margin-top:0;">Начать зарабатывать</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Как с нами связаться</h2>
+        <div class="contacts-block">
+          <p style="color:#666; margin-bottom:16px;">Выбери удобный способ — ответим сразу</p>
+          <div class="contacts-grid">
+            <a href="https://wa.me/message/F2S45S5G6RBAP1" class="contact-btn">
+              <span class="contact-icon">💬</span>Написать в WhatsApp
+            </a>
+            <a href="https://t.me/Partner_Off" class="contact-btn">
+              <span class="contact-icon">📨</span>Написать в Telegram
+            </a>
+            <a href="https://max.ru/u/f9LHodD0cOLynQJ7H0atPDRne_ok9hPUicrGMigFXDJYfSS90a9_yCf1JCU" class="contact-btn">
+              <span class="contact-icon">📱</span>Скачать приложение
+            </a>
+            <a href="https://reg.eda.yandex.ru/?advertisement_campaign=forms_for_agents&user_invite_code=cb7de4fa438e4d46bf62f740d1c9749a&utm_content=blank" class="contact-btn" style="background:#fff; border:1px solid var(--border);">
+              <span class="contact-icon">🤝</span>Партнёрская программа
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Что ты получишь</h2>
+        <div class="income-block">
+          <p style="color:#666; font-size:15px;">Средний доход курьера</p>
+          <div class="income-value">от 3 500 ₽</div>
+          <p style="color:#666; font-size:14px;">в день при активной работе</p>
+        </div>
+        <div class="conditions-grid">
+          <div class="condition-item">
+            <strong>Выплаты</strong>
+            <span>ежедневно или раз в неделю</span>
+          </div>
+          <div class="condition-item">
+            <strong>График</strong>
+            <span>от 2 часов, выбираешь сам</span>
+          </div>
+          <div class="condition-item">
+            <strong>Бонусы</strong>
+            <span>за пиковые часы и новичков</span>
+          </div>
+          <div class="condition-item">
+            <strong>Зона</strong>
+            <span>выбирай район рядом с домом</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Оставь заявку — мы свяжемся с тобой</h2>
+        <form class="form-block" onsubmit="event.preventDefault(); alert('Спасибо! Заявка отправлена (демо-режим). Для реальной заявки используй кнопку «Оставить заявку» выше.');">
+          <div class="form-group">
+            <input type="text" placeholder="Как к тебе обращаться?" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="+7 (___) ___-__
