@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Привлечение Курьеров Яндекс Еда</title>
-    <link rel="stylesheet" href="styles.css">
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -15,12 +14,10 @@
         .header {
             background-color: #ffcc00;
             text-align: center;
-            padding: 50px 0;
-            position: relative;
+            padding: 30px;
         }
         .header img {
-            max-width: 200px;
-            margin: 20px 0;
+            max-width: 150px;
         }
         .nav {
             background-color: #343a40;
@@ -32,26 +29,21 @@
             color: white;
             margin: 0 15px;
             text-decoration: none;
+            font-weight: bold;
         }
-        .calculator, .testimonials, .contact, .advantages, .links {
+        .section {
             margin: 20px;
             padding: 20px;
-            background: #fff;
+            background: white;
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         }
-        .calculator input {
-            margin: 10px 0;
-            padding: 10px;
-            width: calc(100% - 22px);
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
         .button {
+            display: inline-block;
             background-color: #28a745;
             color: white;
             border: none;
-            padding: 10px 20px;
+            padding: 10px 15px;
             border-radius: 5px;
             cursor: pointer;
         }
@@ -60,39 +52,25 @@
             padding: 20px;
             background-color: #343a40;
             color: white;
-            position: relative;
-            bottom: 0;
-            width: 100%;
-        }
-        .advantages ul, .testimonials p {
-            list-style-type: none;
-            padding: 0;
-        }
-        .advantages li, .testimonials p {
-            padding: 5px 0;
-        }
-        .video-background {
-            position: relative;
-            overflow: hidden;
-            height: 300px;
-        }
-        .video-background video {
-            min-width: 100%;
-            min-height: 100%;
-            position: absolute;
-            left: 50%;
-            top: 50%;
-            transform: translate(-50%, -50%);
-            z-index: -1;
         }
         .links a {
             display: block;
-            margin: 10px 0;
+            margin: 5px 0;
             color: #007bff;
             text-decoration: none;
         }
         .links a:hover {
             text-decoration: underline;
+        }
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .image-gallery img {
+            max-width: 300px;
+            margin: 10px;
+            border-radius: 8px;
         }
     </style>
 </head>
@@ -108,24 +86,18 @@
         <a href="#advantages">Преимущества</a>
         <a href="#testimonials">Отзывы</a>
         <a href="#contact">Контакты</a>
+        <a href="#links">Полезные ссылки</a>
     </div>
 
-    <div class="video-background">
-        <video autoplay muted loop>
-            <source src="path/to/your/video.mp4" type="video/mp4">
-            Ваш браузер не поддерживает видео.
-        </video>
-    </div>
-
-    <div class="calculator" id="calculator">
+    <div class="section" id="calculator">
         <h2>Калькулятор заработка</h2>
-        <input type="number" id="distance" placeholder="Введите расстояние (км)">
-        <input type="number" id="rate" placeholder="Введите ставку за км">
+        <input type="number" id="distance" placeholder="Введите расстояние (км)" style="width: calc(100% - 22px); padding: 10px;">
+        <input type="number" id="rate" placeholder="Введите ставку за км" style="width: calc(100% - 22px); padding: 10px;">
         <button class="button" onclick="calculateEarnings()">Рассчитать</button>
         <h3 id="result"></h3>
     </div>
 
-    <div class="advantages" id="advantages">
+    <div class="section" id="advantages">
         <h2>Преимущества работы с нами</h2>
         <ul>
             <li>Гибкий график работы</li>
@@ -135,42 +107,48 @@
         </ul>
     </div>
 
-    <div class="testimonials" id="testimonials">
+    <div class="section" id="testimonials">
         <h2>Отзывы наших курьеров</h2>
         <p>«С Яндекс Едой я заработал больше, чем ожидал!» - Иван</p>
         <p>«Гибкий график идеален для меня. Рекомендую!» - Анна</p>
     </div>
 
-    <div class="contact" id="contact">
+    <div class="section" id="contact">
         <h2>Свяжитесь с нами</h2>
         <div class="form-group">
-            <input type="text" id="name" placeholder="Ваше имя">
+            <input type="text" id="name" placeholder="Ваше имя" style="width: calc(100% - 22px); padding: 10px;">
         </div>
         <div class="form-group">
-            <input type="email" id="email" placeholder="Ваш email">
+            <input type="email" id="email" placeholder="Ваш email" style="width: calc(100% - 22px); padding: 10px;">
         </div>
         <div class="form-group">
-            <textarea id="message" placeholder="Ваше сообщение"></textarea>
+            <textarea id="message" placeholder="Ваше сообщение" style="width: calc(100% - 22px); padding: 10px;"></textarea>
         </div>
         <button class="button" onclick="submitContact()">Отправить</button>
         <h3 id="contactResponse"></h3>
     </div>
 
-    <div class="links">
+    <div class="section" id="links">
         <h2>Полезные ссылки</h2>
-        <a href="https://reg.eda.yandex.ru/?advertisement_campaign=forms_for_agents&user_invite_code=cb7de4fa438e4d46bf62f740d1c9749a&utm_content=blank" target="_blank">Партнерская программа Яндекс Еда</a>
-        <a href="https://wa.me/message/F2S45S5G6RBAP1" target="_blank">Написать в WhatsApp</a>
-        <a href="https://max.ru/u/f9LHodD0cOLynQJ7H0atPDRne_ok9hPUicrGMigFXDJYfSS90a9_yCf1JCU" target="_blank">Max</a>
-        <a href="https://t.me/Partner_Off" target="_blank">Telegram</a>
+        <div class="links">
+            <a href="https://reg.eda.yandex.ru/?advertisement_campaign=forms_for_agents&user_invite_code=cb7de4fa438e4d46bf62f740d1c9749a&utm_content=blank" target="_blank">Партнерская программа Яндекс Еда</a>
+            <a href="https://wa.me/message/F2S45S5G6RBAP1" target="_blank">Написать в WhatsApp</a>
+            <a href="https://max.ru/u/f9LHodD0cOLynQJ7H0atPDRne_ok9hPUicrGMigFXDJYfSS90a9_yCf1JCU" target="_blank">Max</a>
+            <a href="https://t.me/Partner_Off" target="_blank">Telegram</a>
+            <a href="https://dostavka-yandex.ru/?etext=2202.zeOeYFWiUSXKKiqub6SfJU7sO4Jw_MwTcO0HiyGXelgmjuuX-dASDoefYVm_MKRpi2PZj38vnfj8jsINqTnVcyNqjoKe8MjglVCXikt0DYaZ3Q96zYt4Jzg4UrQArQP1x2T3eee73BObd_1weS_8wmhhemd3bXlwdXJxandxZGY.bd9706eda583373e71b019fe13c0709c089c2dbf&yclid=14052474408375681023&ybaip=1" target="_blank">Официальный сайт Яндекс Еда</a>
+        </div>
+    </div>
+
+    <div class="section image-gallery">
+        <h2>Наши работы</h2>
+        <img src="https://images.unsplash.com/photo-1607130232670-52123ba5be5c?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Курьер на велосипеде">
+        <img src="https://images.unsplash.com/photo-1631617945663-bc6a0f22834e?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Доставка еды">
+        <img src="https://images.unsplash.com/photos/a-person-in-a-garment-NRhQr78cGlA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Курьер с заказом">
+        <img src="https://unsplash.com/photos/man-in-brown-jacket-and-black-cap-standing-beside-white-car-during-daytime-s2djuvIGgTY?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Курьер с машиной">
     </div>
 
     <div class="footer">
         <p>© 2023 Привлечение Курьеров - Все права защищены</p>
-        <h3>Наши работы</h3>
-        <img src="https://unsplash.com/photos/man-in-brown-jacket-and-black-cap-standing-beside-white-car-during-daytime-s2djuvIGgTY?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Пример работы" style="width:100%; height:auto;">
-        <img src="https://images.unsplash.com/photo-1631617945663-bc6a0f22834e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Пример работы" style="width:100%; height:auto;">
-        <img src="https://images.unsplash.com/photo-1607130232670-52123ba5be5c?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8JUQwJUI0JUQwJUJFJUQxJTgxJUQxJTgyJUQwJUIwJUQwJUIyJUQwJUJBJUQwJUIwJTIwJUQxJThGJUQwJUJEJUQwJUI0JUQwJUI1JUQwJUJBJUQxJTgxJTIwJUQwJUI1JUQwJUI0JUQwJUIwfGVufDB8fDB8fHww" alt="Пример работы" style="width:100%; height:auto;">
-        <img src="https://unsplash.com/photos/a-person-in-a-garment-NRhQr78cGlA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Пример работы" style="width:100%; height:auto;">
     </div>
 
     <script>
