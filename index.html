@@ -38,6 +38,9 @@
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         }
+        .section h2 {
+            color: #343a40;
+        }
         .button {
             display: inline-block;
             background-color: #28a745;
@@ -46,6 +49,7 @@
             padding: 10px 15px;
             border-radius: 5px;
             cursor: pointer;
+            margin-top: 10px;
         }
         .footer {
             text-align: center;
@@ -66,11 +70,22 @@
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
+            margin: -10px;
         }
         .image-gallery img {
-            max-width: 300px;
+            max-width: 32%;
             margin: 10px;
             border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .contact-form input, .contact-form textarea {
+            width: calc(100% - 22px);
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .contact-form textarea {
+            resize: vertical;
+            height: 100px;
         }
     </style>
 </head>
@@ -78,21 +93,23 @@
 
     <div class="header">
         <img src="path/to/your/logo.png" alt="Логотип Яндекс Еда">
-        <h1>Привлечение Курьеров к Яндекс Еда</h1>
+        <h1>Стань Курьером Яндекс Еда!</h1>
+        <p>Заполни заявку и начни зарабатывать прямо сейчас!</p>
     </div>
 
     <div class="nav">
         <a href="#calculator">Калькулятор</a>
         <a href="#advantages">Преимущества</a>
-        <a href="#testimonials">Отзывы</a>
+        <a href="#application">Анкета</a>
+        <a href="#faq">Часто задаваемые вопросы</a>
         <a href="#contact">Контакты</a>
         <a href="#links">Полезные ссылки</a>
     </div>
 
     <div class="section" id="calculator">
         <h2>Калькулятор заработка</h2>
-        <input type="number" id="distance" placeholder="Введите расстояние (км)" style="width: calc(100% - 22px); padding: 10px;">
-        <input type="number" id="rate" placeholder="Введите ставку за км" style="width: calc(100% - 22px); padding: 10px;">
+        <input type="number" id="distance" placeholder="Введите расстояние (км)">
+        <input type="number" id="rate" placeholder="Введите ставку за км">
         <button class="button" onclick="calculateEarnings()">Рассчитать</button>
         <h3 id="result"></h3>
     </div>
@@ -100,39 +117,43 @@
     <div class="section" id="advantages">
         <h2>Преимущества работы с нами</h2>
         <ul>
-            <li>Гибкий график работы</li>
-            <li>Конкурентоспособные ставки</li>
-            <li>Поддержка 24/7</li>
-            <li>Возможность повышения дохода</li>
+            <li>Гибкий график — подбираешь под себя</li>
+            <li>Без опыта, резюме и собеседований</li>
+            <li>Работа недалеко от дома или учебного заведения</li>
+            <li>Оплата — ежедневно или раз в неделю</li>
+            <li>Заработная оплата с учетом бонусов и скидок</li>
+            <li>Работа на автомобиле, велосипеде или пешком</li>
         </ul>
     </div>
 
-    <div class="section" id="testimonials">
-        <h2>Отзывы наших курьеров</h2>
-        <p>«С Яндекс Едой я заработал больше, чем ожидал!» - Иван</p>
-        <p>«Гибкий график идеален для меня. Рекомендую!» - Анна</p>
+    <div class="section" id="application">
+        <h2>Заполни анкету</h2>
+        <p>Заполни анкету и начинай зарабатывать уже завтра!</p>
+        <div class="contact-form">
+            <input type="text" id="name" placeholder="Ваше имя">
+            <input type="email" id="email" placeholder="Ваш email">
+            <textarea id="message" placeholder="Ваше сообщение"></textarea>
+            <button class="button" onclick="submitContact()">Отправить</button>
+            <h3 id="contactResponse"></h3>
+        </div>
     </div>
 
-    <div class="section" id="contact">
-        <h2>Свяжитесь с нами</h2>
-        <div class="form-group">
-            <input type="text" id="name" placeholder="Ваше имя" style="width: calc(100% - 22px); padding: 10px;">
-        </div>
-        <div class="form-group">
-            <input type="email" id="email" placeholder="Ваш email" style="width: calc(100% - 22px); padding: 10px;">
-        </div>
-        <div class="form-group">
-            <textarea id="message" placeholder="Ваше сообщение" style="width: calc(100% - 22px); padding: 10px;"></textarea>
-        </div>
-        <button class="button" onclick="submitContact()">Отправить</button>
-        <h3 id="contactResponse"></h3>
+    <div class="section" id="faq">
+        <h2>Часто задаваемые вопросы</h2>
+        <ul>
+            <li><strong>Существуют ли возрастные рамки?</strong> Да, необходимо быть старше 18 лет.</li>
+            <li><strong>Обязательно ли иметь личный транспорт?</strong> Нет, можно работать на велосипеде или пешком.</li>
+            <li><strong>Какие документы требуются для трудоустройства?</strong> Потребуется паспорт и ИНН.</li>
+            <li><strong>Как осуществляются выплаты?</strong> Выплаты могут производиться ежедневно или раз в неделю на карту.</li>
+            <li><strong>Можно ли совместить эту деятельность с основным трудоустройством?</strong> Да, вы можете работать в удобное время, включая выходные.</li>
+        </ul>
     </div>
 
     <div class="section" id="links">
         <h2>Полезные ссылки</h2>
         <div class="links">
             <a href="https://reg.eda.yandex.ru/?advertisement_campaign=forms_for_agents&user_invite_code=cb7de4fa438e4d46bf62f740d1c9749a&utm_content=blank" target="_blank">Партнерская программа Яндекс Еда</a>
-            <a href="https://wa.me/message/F2S45S5G6RBAP1" target="_blank">Написать в WhatsApp</a>
+            <a href="https://wa.me/message/F2S45S5G6RBAP1" target="_blank">Связаться через WhatsApp</a>
             <a href="https://max.ru/u/f9LHodD0cOLynQJ7H0atPDRne_ok9hPUicrGMigFXDJYfSS90a9_yCf1JCU" target="_blank">Max</a>
             <a href="https://t.me/Partner_Off" target="_blank">Telegram</a>
             <a href="https://dostavka-yandex.ru/?etext=2202.zeOeYFWiUSXKKiqub6SfJU7sO4Jw_MwTcO0HiyGXelgmjuuX-dASDoefYVm_MKRpi2PZj38vnfj8jsINqTnVcyNqjoKe8MjglVCXikt0DYaZ3Q96zYt4Jzg4UrQArQP1x2T3eee73BObd_1weS_8wmhhemd3bXlwdXJxandxZGY.bd9706eda583373e71b019fe13c0709c089c2dbf&yclid=14052474408375681023&ybaip=1" target="_blank">Официальный сайт Яндекс Еда</a>
@@ -143,12 +164,13 @@
         <h2>Наши работы</h2>
         <img src="https://images.unsplash.com/photo-1607130232670-52123ba5be5c?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Курьер на велосипеде">
         <img src="https://images.unsplash.com/photo-1631617945663-bc6a0f22834e?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="Доставка еды">
-        <img src="https://images.unsplash.com/photos/a-person-in-a-garment-NRhQr78cGlA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Курьер с заказом">
+        <img src="https://images.unsplash.com/photos/a-person-in-a-garment-NRhQr78cGlA?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Курьер на улице">
         <img src="https://unsplash.com/photos/man-in-brown-jacket-and-black-cap-standing-beside-white-car-during-daytime-s2djuvIGgTY?utm_source=unsplash&utm_medium=referral&utm_content=creditShareLink" alt="Курьер с машиной">
     </div>
 
     <div class="footer">
         <p>© 2023 Привлечение Курьеров - Все права защищены</p>
+        <p>© 2026 dostavka-yandex.ru — Официальный партнёр Яндекс Еды</p>
     </div>
 
     <script>
